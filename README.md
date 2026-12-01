@@ -1,52 +1,52 @@
-# AgroVision AI
+﻿# AgroVision AI
 
-## Classificação inteligente de doenças em plantas
+## ClassificaÃ§Ã£o inteligente de doenÃ§as em plantas
 
-O AgroVision AI é um software desenvolvido para aplicar técnicas de Inteligência Artificial na identificação de espécies vegetais e possíveis doenças por meio da análise de imagens de folhas.
+O AgroVision AI Ã© um software desenvolvido para aplicar tÃ©cnicas de InteligÃªncia Artificial na identificaÃ§Ã£o de espÃ©cies vegetais e possÃ­veis doenÃ§as por meio da anÃ¡lise de imagens de folhas.
 
 O projeto utiliza Redes Neurais Convolucionais (CNNs), treinadas com o dataset PlantVillage, e disponibiliza uma interface interativa desenvolvida com Streamlit.
 
 ## Objetivos
 
 - Aplicar redes neurais artificiais a um problema real da agricultura.
-- Identificar espécies vegetais e possíveis doenças.
+- Identificar espÃ©cies vegetais e possÃ­veis doenÃ§as.
 - Comparar diferentes arquiteturas de redes neurais convolucionais.
-- Analisar a influência da quantidade de camadas convolucionais na acurácia.
+- Analisar a influÃªncia da quantidade de camadas convolucionais na acurÃ¡cia.
 - Integrar o modelo treinado a um software funcional.
-- Identificar limitações e propor melhorias futuras.
+- Identificar limitaÃ§Ãµes e propor melhorias futuras.
 
 ## Funcionalidades
 
 - Upload de imagens nos formatos JPG, JPEG e PNG.
-- Identificação de 14 espécies vegetais.
-- Classificação em 38 categorias.
-- Identificação de folhas saudáveis e possíveis doenças.
-- Apresentação da pontuação da classificação.
-- Exibição das três classificações mais prováveis.
-- Descrição das condições fitossanitárias.
-- Alerta para classificações com pontuação inferior a 70%.
-- Painel de comparação do desempenho das redes neurais.
+- IdentificaÃ§Ã£o de 14 espÃ©cies vegetais.
+- ClassificaÃ§Ã£o em 38 categorias.
+- IdentificaÃ§Ã£o de folhas saudÃ¡veis e possÃ­veis doenÃ§as.
+- ApresentaÃ§Ã£o da pontuaÃ§Ã£o da classificaÃ§Ã£o.
+- ExibiÃ§Ã£o das trÃªs classificaÃ§Ãµes mais provÃ¡veis.
+- DescriÃ§Ã£o das condiÃ§Ãµes fitossanitÃ¡rias.
+- Alerta para classificaÃ§Ãµes com pontuaÃ§Ã£o inferior a 70%.
+- Painel de comparaÃ§Ã£o do desempenho das redes neurais.
 
 ## Tecnologias utilizadas
 
 | Tecnologia | Finalidade |
 |---|---|
-| Python 3.12 | Linguagem de programação |
-| TensorFlow | Treinamento e execução da rede neural |
-| Keras | Construção das arquiteturas CNN |
+| Python 3.12 | Linguagem de programaÃ§Ã£o |
+| TensorFlow | Treinamento e execuÃ§Ã£o da rede neural |
+| Keras | ConstruÃ§Ã£o das arquiteturas CNN |
 | Streamlit | Interface web |
 | NumPy | Processamento de dados |
-| Pandas | Organização dos resultados |
-| Pillow | Manipulação de imagens |
+| Pandas | OrganizaÃ§Ã£o dos resultados |
+| Pillow | ManipulaÃ§Ã£o de imagens |
 | Google Colab | Treinamento com GPU |
 | Visual Studio Code | Desenvolvimento do software |
-| Git e GitHub | Controle de versão |
+| Git e GitHub | Controle de versÃ£o |
 
 ## Dataset
 
-O treinamento foi realizado utilizando o dataset PlantVillage, composto por imagens de folhas saudáveis e folhas com diferentes condições fitossanitárias.
+O treinamento foi realizado utilizando o dataset PlantVillage, composto por imagens de folhas saudÃ¡veis e folhas com diferentes condiÃ§Ãµes fitossanitÃ¡rias.
 
-Foram utilizadas 38 categorias distribuídas entre 14 tipos de plantas:
+Foram utilizadas 38 categorias distribuÃ­das entre 14 tipos de plantas:
 
 - Macieira
 - Mirtilo
@@ -55,47 +55,47 @@ Foram utilizadas 38 categorias distribuídas entre 14 tipos de plantas:
 - Videira
 - Laranjeira
 - Pessegueiro
-- Pimentão
+- PimentÃ£o
 - Batateira
 - Framboeseira
 - Soja
-- Abóbora
+- AbÃ³bora
 - Morangueiro
 - Tomateiro
 
-As imagens foram redimensionadas para 128 × 128 pixels, utilizando três canais de cores RGB.
+As imagens foram redimensionadas para 128 Ã— 128 pixels, utilizando trÃªs canais de cores RGB.
 
 ## Arquiteturas avaliadas
 
-Foram desenvolvidas três redes neurais convolucionais, variando a quantidade de camadas convolucionais e filtros.
+Foram desenvolvidas trÃªs redes neurais convolucionais, variando a quantidade de camadas convolucionais e filtros.
 
-| Modelo | Camadas convolucionais | Filtros | Acurácia de validação | Loss de validação |
+| Modelo | Camadas convolucionais | Filtros | AcurÃ¡cia de validaÃ§Ã£o | Loss de validaÃ§Ã£o |
 |---|---:|---|---:|---:|
 | CNN 1 | 1 | 32 | 63,05% | 1,306729 |
 | CNN 2 | 2 | 32, 64 | 83,69% | 0,530958 |
 | CNN 3 | 3 | 32, 64, 128 | 92,02% | 0,263386 |
 
-As métricas apresentadas correspondem à reavaliação dos modelos após a remoção de imagens duplicadas dos conjuntos de validação e teste.
+As mÃ©tricas apresentadas correspondem Ã  reavaliaÃ§Ã£o dos modelos apÃ³s a remoÃ§Ã£o de imagens duplicadas dos conjuntos de validaÃ§Ã£o e teste.
 
-### Parâmetros de treinamento
+### ParÃ¢metros de treinamento
 
-- Épocas: 10
+- Ã‰pocas: 10
 - Otimizador: Adam
 - Taxa de aprendizado: 0,001
-- Função de perda: Sparse Categorical Crossentropy
-- Função de ativação intermediária: ReLU
-- Função de ativação de saída: Softmax
-- Dimensão das imagens: 128 × 128 × 3
-- Normalização: camada Rescaling
+- FunÃ§Ã£o de perda: Sparse Categorical Crossentropy
+- FunÃ§Ã£o de ativaÃ§Ã£o intermediÃ¡ria: ReLU
+- FunÃ§Ã£o de ativaÃ§Ã£o de saÃ­da: Softmax
+- DimensÃ£o das imagens: 128 Ã— 128 Ã— 3
+- NormalizaÃ§Ã£o: camada Rescaling
 - Ambiente de treinamento: Google Colab com GPU NVIDIA T4
 
 ## Modelo selecionado
 
-A CNN 3 foi selecionada por apresentar o melhor desempenho no conjunto de validação.
+A CNN 3 foi selecionada por apresentar o melhor desempenho no conjunto de validaÃ§Ã£o.
 
-Sua arquitetura é composta por:
+Sua arquitetura Ã© composta por:
 
-1. Camada de normalização Rescaling.
+1. Camada de normalizaÃ§Ã£o Rescaling.
 2. Camada convolucional com 32 filtros.
 3. Camada MaxPooling2D.
 4. Camada convolucional com 64 filtros.
@@ -103,66 +103,66 @@ Sua arquitetura é composta por:
 6. Camada convolucional com 128 filtros.
 7. Camada MaxPooling2D.
 8. Camada GlobalAveragePooling2D.
-9. Camada Dense com 128 neurônios e ativação ReLU.
-10. Camada Dense com 38 neurônios e ativação Softmax.
+9. Camada Dense com 128 neurÃ´nios e ativaÃ§Ã£o ReLU.
+10. Camada Dense com 38 neurÃ´nios e ativaÃ§Ã£o Softmax.
 
-Total de parâmetros treináveis: 114.662.
+Total de parÃ¢metros treinÃ¡veis: 114.662.
 
 ## Resultados finais
 
 A CNN 3 apresentou os seguintes resultados no conjunto de teste:
 
-| Métrica | Resultado |
+| MÃ©trica | Resultado |
 |---|---:|
-| Acurácia | 92,10% |
-| Precisão macro | 90,74% |
+| AcurÃ¡cia | 92,10% |
+| PrecisÃ£o macro | 90,74% |
 | Recall macro | 88,80% |
 | F1-score macro | 89,52% |
 | Loss de teste | 0,258303 |
 | Imagens avaliadas | 8.138 |
-| Classificações corretas | 7.495 |
-| Classificações incorretas | 643 |
+| ClassificaÃ§Ãµes corretas | 7.495 |
+| ClassificaÃ§Ãµes incorretas | 643 |
 
-O aumento da quantidade de camadas convolucionais e filtros apresentou uma associação positiva com a acurácia nas arquiteturas avaliadas.
+O aumento da quantidade de camadas convolucionais e filtros apresentou uma associaÃ§Ã£o positiva com a acurÃ¡cia nas arquiteturas avaliadas.
 
-Entre a CNN 1 e a CNN 3, foi observado um aumento de 28,97 pontos percentuais na acurácia de validação.
+Entre a CNN 1 e a CNN 3, foi observado um aumento de 28,97 pontos percentuais na acurÃ¡cia de validaÃ§Ã£o.
 
 ## Testes funcionais
 
-Após a integração do modelo ao software, foram realizados testes utilizando fotografias de diferentes plantas.
+ApÃ³s a integraÃ§Ã£o do modelo ao software, foram realizados testes utilizando fotografias de diferentes plantas.
 
-| Planta | Condição prevista | Pontuação |
+| Planta | CondiÃ§Ã£o prevista | PontuaÃ§Ã£o |
 |---|---|---:|
 | Milho | Helmintosporiose | 70,02% |
-| Morangueiro | Queima das folhas | Não registrada |
+| Morangueiro | Queima das folhas | NÃ£o registrada |
 | Videira | Esca da videira | 59,82% |
 
-Os testes demonstraram o funcionamento da aplicação e a identificação das três espécies vegetais.
+Os testes demonstraram o funcionamento da aplicaÃ§Ã£o e a identificaÃ§Ã£o das trÃªs espÃ©cies vegetais.
 
-No caso da videira, a segunda classificação apresentada foi podridão negra, com pontuação de 40,05%, demonstrando a incerteza do modelo diante de condições visualmente semelhantes.
+No caso da videira, a segunda classificaÃ§Ã£o apresentada foi podridÃ£o negra, com pontuaÃ§Ã£o de 40,05%, demonstrando a incerteza do modelo diante de condiÃ§Ãµes visualmente semelhantes.
 
-As doenças previstas não foram confirmadas por avaliação especializada. Portanto, esses testes constituem evidências funcionais do software, e não uma validação agronômica.
+As doenÃ§as previstas nÃ£o foram confirmadas por avaliaÃ§Ã£o especializada. Portanto, esses testes constituem evidÃªncias funcionais do software, e nÃ£o uma validaÃ§Ã£o agronÃ´mica.
 
 ## Estrutura do projeto
 
     AgroVision-AI/
-    ├── .streamlit/
-    │   └── config.toml
-    ├── assets/
-    ├── models/
-    │   ├── classes.json
-    │   └── modelo_plantas.keras
-    ├── app.py
-    ├── classificador.py
-    ├── doencas.py
-    ├── teste_modelo.py
-    ├── requirements.txt
-    ├── .gitignore
-    └── README.md
+    â”œâ”€â”€ .streamlit/
+    â”‚   â””â”€â”€ config.toml
+    â”œâ”€â”€ assets/
+    â”œâ”€â”€ models/
+    â”‚   â”œâ”€â”€ classes.json
+    â”‚   â””â”€â”€ modelo_plantas.keras
+    â”œâ”€â”€ app.py
+    â”œâ”€â”€ classificador.py
+    â”œâ”€â”€ doencas.py
+    â”œâ”€â”€ teste_modelo.py
+    â”œâ”€â”€ requirements.txt
+    â”œâ”€â”€ .gitignore
+    â””â”€â”€ README.md
 
 ## Como executar
 
-### 1. Clonar o repositório
+### 1. Clonar o repositÃ³rio
 
     git clone https://github.com/JayneTB/AgroVision-AI.git
     cd AgroVision-AI
@@ -175,7 +175,7 @@ As doenças previstas não foram confirmadas por avaliação especializada. Port
 
     .\.venv\Scripts\Activate.ps1
 
-### 4. Instalar as dependências
+### 4. Instalar as dependÃªncias
 
     python -m pip install -r requirements.txt
 
@@ -183,46 +183,46 @@ As doenças previstas não foram confirmadas por avaliação especializada. Port
 
     python teste_modelo.py
 
-### 6. Executar a aplicação
+### 6. Executar a aplicaÃ§Ã£o
 
     python -m streamlit run app.py
 
-A aplicação estará disponível em:
+A aplicaÃ§Ã£o estarÃ¡ disponÃ­vel em:
 
 http://localhost:8501
 
-## Limitações
+## LimitaÃ§Ãµes
 
-- O dataset possui imagens obtidas predominantemente em condições controladas.
+- O dataset possui imagens obtidas predominantemente em condiÃ§Ãµes controladas.
 - Existe desbalanceamento entre as categorias.
-- Algumas doenças apresentam características visuais semelhantes.
-- O desempenho em condições reais de cultivo ainda não foi validado.
-- O modelo não possui uma categoria específica para espécies desconhecidas.
-- As pontuações Softmax não foram calibradas.
-- A seleção inicial dos checkpoints ocorreu antes da remoção de imagens duplicadas entre os conjuntos.
-- A verificação por hashes identificou duplicatas exatas, mas não garante a ausência de imagens visualmente semelhantes.
+- Algumas doenÃ§as apresentam caracterÃ­sticas visuais semelhantes.
+- O desempenho em condiÃ§Ãµes reais de cultivo ainda nÃ£o foi validado.
+- O modelo nÃ£o possui uma categoria especÃ­fica para espÃ©cies desconhecidas.
+- As pontuaÃ§Ãµes Softmax nÃ£o foram calibradas.
+- A seleÃ§Ã£o inicial dos checkpoints ocorreu antes da remoÃ§Ã£o de imagens duplicadas entre os conjuntos.
+- A verificaÃ§Ã£o por hashes identificou duplicatas exatas, mas nÃ£o garante a ausÃªncia de imagens visualmente semelhantes.
 
 ## Trabalhos futuros
 
-- Aplicação de técnicas de Data Augmentation.
-- Utilização de Dropout e outras estratégias de regularização.
+- AplicaÃ§Ã£o de tÃ©cnicas de Data Augmentation.
+- UtilizaÃ§Ã£o de Dropout e outras estratÃ©gias de regularizaÃ§Ã£o.
 - Balanceamento das categorias.
-- Avaliação de arquiteturas com Transfer Learning.
-- Inclusão de imagens obtidas em condições reais de cultivo.
-- Implementação de mecanismos para detectar espécies desconhecidas.
-- Calibração das pontuações de classificação.
-- Aplicação de Grad-CAM para interpretação das previsões.
+- AvaliaÃ§Ã£o de arquiteturas com Transfer Learning.
+- InclusÃ£o de imagens obtidas em condiÃ§Ãµes reais de cultivo.
+- ImplementaÃ§Ã£o de mecanismos para detectar espÃ©cies desconhecidas.
+- CalibraÃ§Ã£o das pontuaÃ§Ãµes de classificaÃ§Ã£o.
+- AplicaÃ§Ã£o de Grad-CAM para interpretaÃ§Ã£o das previsÃµes.
 
 ## Aviso
 
-O AgroVision AI é um protótipo acadêmico desenvolvido para fins educacionais. Seus resultados não substituem diagnósticos realizados por profissionais especializados.
+O AgroVision AI Ã© um protÃ³tipo acadÃªmico desenvolvido para fins educacionais. Seus resultados nÃ£o substituem diagnÃ³sticos realizados por profissionais especializados.
 
 ## Autora
 
 **Jayne Thais Budny**
 
-Engenharia de Software — UNIJUÍ
+Engenharia de Software â€” UNIJUÃ
 
-Disciplina: Inteligência Artificial
+Disciplina: InteligÃªncia Artificial
 
 2026
