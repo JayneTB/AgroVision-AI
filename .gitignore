@@ -1,0 +1,25 @@
+
+# Ambiente virtual
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Configuracoes locais
+.env
+.streamlit/secrets.toml
+.vscode/
+
+# Arquivos temporarios
+*.tmp
+*.log
+
+# Sistema operacional
+Thumbs.db
+.DS_Store
+
+# Arquivos compactados
+*.zip
