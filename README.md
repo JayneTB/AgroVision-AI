@@ -281,8 +281,8 @@ O AgroVision AI é um protótipo acadêmico desenvolvido para fins educacionais.
 
 ## Autoras
 
-**Jayne Thais Budny**
-**Júlia Bourscheid**
+**Jayne Thais Budny** -
+**Júlia Bourscheid** -
 **Camila Eduarda Servat**
 
 Engenharia de Software — UNIJUÍ
